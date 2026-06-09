@@ -1,0 +1,31 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Build outputs ─────────────────────────────────────────────
+client/dist/
+client/.vite/
+server/dist/
+
+# ── Environment variables ─────────────────────────────────────
+.env
+.env.local
+.env.*.local
+# Allow the example file to be committed
+!server/.env.example
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS & editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# ── TypeScript build cache ────────────────────────────────────
+*.tsbuildinfo
+client/node_modules/.tmp/
